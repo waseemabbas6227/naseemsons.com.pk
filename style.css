@@ -1,0 +1,437 @@
+/* ======================================
+   NASEEM ABBAS AND SONS
+   STYLE.CSS - PART 1
+====================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f4f8fc;
+    color:#222;
+    line-height:1.6;
+}
+
+.container{
+    width:95%;
+    max-width:1200px;
+    margin:40px auto;
+    background:#fff;
+    border-radius:15px;
+    box-shadow:0 10px 30px rgba(0,0,0,.12);
+    overflow:hidden;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+header{
+    background:#0b5ed7;
+    color:#fff;
+    text-align:center;
+    padding:35px 20px;
+}
+
+header h1{
+    font-size:36px;
+    font-weight:700;
+}
+
+header h2{
+    margin-top:10px;
+    font-size:24px;
+    font-weight:500;
+}
+
+.subtitle{
+    margin-top:12px;
+    font-size:18px;
+    opacity:.95;
+}
+
+/* ===========================
+   WELCOME BOX
+=========================== */
+
+.welcome{
+    margin:30px;
+    padding:25px;
+    border-left:6px solid #0b5ed7;
+    background:#eef5ff;
+    border-radius:10px;
+}
+
+.welcome h3{
+    margin-bottom:15px;
+    color:#0b5ed7;
+}
+
+.welcome p{
+    font-size:16px;
+}
+
+/* ===========================
+   BUYER CARD
+=========================== */
+
+.buyer-card{
+    margin:30px;
+    padding:25px;
+    background:#fafafa;
+    border-radius:12px;
+    border:1px solid #ddd;
+}
+
+.buyer-card h3{
+    color:#0b5ed7;
+    margin-bottom:20px;
+}
+
+.input-group{
+    margin-bottom:20px;
+}
+
+.input-group label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:600;
+}
+
+.input-group input,
+.input-group textarea{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:15px;
+    transition:.3s;
+}
+
+.input-group input:focus,
+.input-group textarea:focus{
+    outline:none;
+    border-color:#0b5ed7;
+    box-shadow:0 0 8px rgba(11,94,215,.2);
+}
+
+/* ===========================
+   TABLE
+=========================== */
+
+.table-title{
+    margin:30px;
+    color:#0b5ed7;
+}
+
+table{
+    width:95%;
+    margin:20px auto 40px;
+    border-collapse:collapse;
+}
+
+table thead{
+    background:#0b5ed7;
+    color:#fff;
+}
+
+table th,
+table td{
+    border:1px solid #ddd;
+    padding:14px;
+    text-align:center;
+}
+
+table tbody tr:nth-child(even){
+    background:#f8f9fb;
+}
+
+table tbody tr:hover{
+    background:#eef5ff;
+}
+
+.offer-box{
+    width:120px;
+    padding:8px;
+    border:1px solid #bbb;
+    border-radius:6px;
+}
+
+/* Radio Buttons */
+
+input[type="radio"]{
+    transform:scale(1.2);
+    cursor:pointer;
+}
+/* ======================================
+   STYLE.CSS - PART 2
+====================================== */
+
+/* ===========================
+   PAYMENT SECTION
+=========================== */
+
+.payment-section{
+    width:95%;
+    margin:30px auto;
+}
+
+.payment-section h2{
+    color:#0b5ed7;
+    margin-bottom:20px;
+}
+
+.payment-card{
+    background:#f8f9fc;
+    border:1px solid #d9e3f0;
+    border-radius:10px;
+    padding:20px;
+    margin-bottom:20px;
+}
+
+.payment-card h4{
+    margin-bottom:15px;
+    color:#0b5ed7;
+}
+
+.payment-card label{
+    margin-right:25px;
+    font-weight:500;
+    cursor:pointer;
+}
+
+.payment-card input[type="radio"]{
+    margin-right:8px;
+}
+
+/* ===========================
+   SUMMARY
+=========================== */
+
+.summary-box{
+    width:95%;
+    margin:30px auto;
+    background:#eef5ff;
+    border-left:6px solid #0b5ed7;
+    padding:20px;
+    border-radius:10px;
+}
+
+.summary-box h2{
+    color:#0b5ed7;
+    margin-bottom:10px;
+}
+
+/* ===========================
+   SUBMIT BUTTON
+=========================== */
+
+.submit-section{
+    text-align:center;
+    margin:40px 0;
+}
+
+#submitBtn{
+    background:#0b5ed7;
+    color:#fff;
+    border:none;
+    padding:15px 45px;
+    font-size:18px;
+    font-weight:600;
+    border-radius:10px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#submitBtn:hover{
+    background:#0849a8;
+    transform:translateY(-2px);
+    box-shadow:0 8px 20px rgba(11,94,215,.25);
+}
+
+/* ===========================
+   SUCCESS MESSAGE
+=========================== */
+
+.success-message{
+    display:none;
+    width:90%;
+    margin:30px auto;
+    padding:25px;
+    background:#d4edda;
+    border:1px solid #28a745;
+    color:#155724;
+    border-radius:10px;
+    text-align:center;
+}
+
+.success-message h3{
+    margin-bottom:10px;
+}
+
+/* ===========================
+   ERROR MESSAGE
+=========================== */
+
+.error-message{
+    display:none;
+    width:90%;
+    margin:30px auto;
+    padding:25px;
+    background:#f8d7da;
+    border:1px solid #dc3545;
+    color:#721c24;
+    border-radius:10px;
+    text-align:center;
+}
+
+.error-message h3{
+    margin-bottom:10px;
+}
+
+/* ===========================
+   LOADING MESSAGE
+=========================== */
+
+.loading-message{
+    display:none;
+    width:90%;
+    margin:20px auto;
+    text-align:center;
+    font-size:18px;
+    color:#0b5ed7;
+    font-weight:600;
+}
+
+/* ===========================
+   ANIMATION
+=========================== */
+
+.container{
+    animation:fadeIn .8s ease;
+}
+
+@keyframes fadeIn{
+
+    from{
+        opacity:0;
+        transform:translateY(25px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:992px){
+
+table{
+
+display:block;
+overflow-x:auto;
+
+}
+
+header h1{
+
+font-size:30px;
+
+}
+
+header h2{
+
+font-size:20px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.container{
+
+width:98%;
+
+}
+
+table th,
+table td{
+
+padding:10px;
+font-size:14px;
+
+}
+
+.offer-box{
+
+width:90px;
+
+}
+
+#submitBtn{
+
+width:90%;
+
+}
+
+}
+
+@media(max-width:480px){
+
+header{
+
+padding:25px 15px;
+
+}
+
+header h1{
+
+font-size:24px;
+
+}
+
+header h2{
+
+font-size:18px;
+
+}
+
+.subtitle{
+
+font-size:15px;
+
+}
+
+.welcome{
+
+margin:15px;
+
+padding:18px;
+
+}
+
+.buyer-card{
+
+margin:15px;
+
+padding:18px;
+
+}
+
+.payment-card{
+
+padding:15px;
+
+}
+
+}

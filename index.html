@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Naseem Abbas and Sons | Price Confirmation Form</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<script>
+
+emailjs.init("zqqJazUp76PEMf8oK");
+
+</script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+
+<h1>Naseem Abbas and Sons</h1>
+
+<h2>Natural Sheep Casings</h2>
+
+<p class="subtitle">
+
+Price Confirmation Form
+
+</p>
+
+</header>
+
+<section class="welcome">
+
+<h3>Dear Mr. Monceanu George,</h3>
+
+<p>
+
+Thank you for your interest in our products.
+
+Kindly review the prices below.
+
+Please select Accept or Not Accept.
+
+If you would like to negotiate,
+
+enter your preferred price.
+
+Your feedback is highly appreciated.
+
+</p>
+
+</section>
+
+<form id="quotationForm">
+
+<div class="buyer-card">
+
+<h3>Buyer Information</h3>
+
+<div class="input-group">
+
+<label>Buyer Name</label>
+
+<input
+type="text"
+name="buyer_name"
+value="Mr. Monceanu George"
+readonly>
+
+</div>
+
+<div class="input-group">
+
+<label>Company Name</label>
+
+<input
+type="text"
+name="company_name"
+value="Monceanu INO Casings"
+readonly>
+
+</div>
+
+</div>
+
+<h3 class="table-title">
+
+Price Confirmation
+
+</h3>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Caliber</th>
+
+<th>Quality</th>
+
+<th>Price (€)</th>
+
+<th>Accept</th>
+
+<th>Not Accept</th>
+
+<th>Your Offer (€)</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td>17/19</td>
+
+<td>AB</td>
+
+<td>2.00</td>
+
+<td>
+
+<input
+type="radio"
+name="17_19"
+value="Accepted">
+
+</td>
+
+<td>
+
+<input
+type="radio"
+name="17_19"
+value="Not Accepted">
+
+</td>
+
+<td>
+
+<input
+type="number"
+name="offer17_19"
+placeholder="Your Offer">
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>18/20</td>
+
+<td>AB</td>
+
+<td>4.50</td>
+
+<td>
+
+<input
+type="radio"
+name="18_20"
+value="Accepted">
+
+</td>
+
+<td>
+
+<input
+type="radio"
+name="18_20"
+value="Not Accepted">
+
+</td>
+
+<td>
+
+<input
+type="number"
+name="offer18_20"
+placeholder="Your Offer">
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>19/21</td>
+
+<td>AB</td>
+
+<td>5.25</td>
+
+<td>
+
+<input
+type="radio"
+name="19_21"
+value="Accepted">
+
+</td>
+
+<td>
+
+<input
+type="radio"
+name="19_21"
+value="Not Accepted">
+
+</td>
+
+<td>
+
+<input
+type="number"
+name="offer19_21"
+placeholder="Your Offer">
+
+</td>
+
+</tr>
+<tr>
+
+<td>20/22</td>
+
+<td>AB</td>
+
+<td>6.00</td>
+
+<td>
+<input
+type="radio"
+name="20_22_ab"
+value="Accepted">
+</td>
+
+<td>
+<input
+type="radio"
+name="20_22_ab"
+value="Not Accepted">
+</td>
+
+<td>
+<input
+type="number"
+name="offer20_22_ab"
+placeholder="Your Offer (€)"
+class="offer-box">
+</td>
+
+</tr>
+
+<tr>
+
+<td>22/24</td>
+
+<td>AB</td>
+
+<td>8.50</td>
+
+<td>
+<input
+type="radio"
+name="22_24_ab"
+value="Accepted">
+</td>
+
+<td>
+<input
+type="radio"
+name="22_24_ab"
+value="Not Accepted">
+</td>
+
+<td>
+<input
+type="number"
+name="offer22_24_ab"
+placeholder="Your Offer (€)"
+class="offer-box">
+</td>
+
+</tr>
+
+<tr>
+
+<td>18/20</td>
+
+<td>BC</td>
+
+<td>2.15</td>
+
+<td>
+<input
+type="radio"
+name="18_20_bc"
+value="Accepted">
+</td>
+
+<td>
+<input
+type="radio"
+name="18_20_bc"
+value="Not Accepted">
+</td>
+
+<td>
+<input
+type="number"
+name="offer18_20_bc"
+placeholder="Your Offer (€)"
+class="offer-box">
+</td>
+
+</tr>
+
+<tr>
+
+<td>20/22</td>
+
+<td>BC</td>
+
+<td>3.00</td>
+
+<td>
+<input
+type="radio"
+name="20_22_bc"
+value="Accepted">
+</td>
+
+<td>
+<input
+type="radio"
+name="20_22_bc"
+value="Not Accepted">
+</td>
+
+<td>
+<input
+type="number"
+name="offer20_22_bc"
+placeholder="Your Offer (€)"
+class="offer-box">
+</td>
+
+</tr>
+
+<tr>
+
+<td>22/24</td>
+
+<td>BC</td>
+
+<td>4.00</td>
+
+<td>
+<input
+type="radio"
+name="22_24_bc"
+value="Accepted">
+</td>
+
+<td>
+<input
+type="radio"
+name="22_24_bc"
+value="Not Accepted">
+</td>
+
+<td>
+<input
+type="number"
+name="offer22_24_bc"
+placeholder="Your Offer (€)"
+class="offer-box">
+</td>
+
+</tr>
+
+<tr>
+
+<td>18/+ Shorts</td>
+
+<td>ABC</td>
+
+<td>0.25</td>
+
+<td>
+<input
+type="radio"
+name="18_short"
+value="Accepted">
+</td>
+
+<td>
+<input
+type="radio"
+name="18_short"
+value="Not Accepted">
+</td>
+
+<td>
+<input
+type="number"
+name="offer18_short"
+placeholder="Your Offer (€)"
+class="offer-box">
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+<div class="payment-section">
+
+<h2>Payment Terms</h2>
+
+<div class="payment-card">
+
+<h4>25% Against Bill of Lading (B/L)</h4>
+
+<label>
+<input
+type="radio"
+name="payment1"
+value="Accepted">
+Accept
+</label>
+
+<label>
+<input
+type="radio"
+name="payment1"
+value="Not Accepted">
+Not Accept
+</label>
+
+</div>
+
+<div class="payment-card">
+
+<h4>75% CAD (Cash Against Documents)</h4>
+
+<label>
+<input
+type="radio"
+name="payment2"
+value="Accepted">
+Accept
+</label>
+
+<label>
+<input
+type="radio"
+name="payment2"
+value="Not Accepted">
+Not Accept
+</label>
+
+</div>
+
+<div class="input-group">
+
+<label>Preferred Payment Terms</label>
+
+<textarea
+name="preferred_payment"
+rows="3"
+placeholder="Enter your preferred payment terms"></textarea>
+
+</div>
+
+<div class="input-group">
+
+<label>Comments / Suggestions</label>
+
+<textarea
+name="comments"
+rows="5"
+placeholder="Write your comments here..."></textarea>
+
+</div>
+<!-- ===========================
+     SUMMARY
+============================ -->
+
+<div class="summary-box">
+
+<h2>Response Summary</h2>
+
+<p>
+Please review your selections before submitting your response.
+</p>
+
+</div>
+
+<!-- ===========================
+     SUBMIT BUTTON
+============================ -->
+
+<div class="submit-section">
+
+<button
+type="submit"
+id="submitBtn">
+
+Submit Response
+
+</button>
+
+</div>
+
+<!-- ===========================
+     LOADING MESSAGE
+============================ -->
+
+<div
+id="loadingMessage"
+class="loading-message">
+
+Sending your response...
+
+</div>
+
+<!-- ===========================
+     SUCCESS MESSAGE
+============================ -->
+
+<div
+id="successMessage"
+class="success-message">
+
+<h3>
+
+✓ Thank You Mr. Monceanu George
+
+</h3>
+
+<p>
+
+Your response has been sent successfully.
+
+We appreciate your valuable feedback.
+
+Naseem Abbas and Sons will contact you soon.
+
+</p>
+
+</div>
+
+<!-- ===========================
+     ERROR MESSAGE
+============================ -->
+
+<div
+id="errorMessage"
+class="error-message">
+
+<h3>
+
+Something went wrong.
+
+</h3>
+
+<p>
+
+Please try again.
+
+</p>
+
+</div>
+
+</form>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
